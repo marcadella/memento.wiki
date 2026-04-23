@@ -12,4 +12,13 @@ Therefore, the more we write in the Wiki, the less stress we will have when writ
 
 - May 10th: All memory and agent implementations pushed to master
 - May 24th: 1st draft complete
-- May 31st: Report submission 
+- May 31st: Report submission
+
+## Responsibilities
+
+- [ ] Overleaf template: Mayeul
+- [ ] Bounded text-based memory: Mayeul
+- [ ] Graph-based memory: Kian
+- [ ] RAG-based memory: Christian
+- [ ] Agent architecture: Mayeul
+- [ ] Report writing: All
