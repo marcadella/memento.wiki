@@ -12,3 +12,5 @@ Also contains a section on RAG (in `Related work`) --> for you Christian!
 
 - [Benjamin's notebook](https://colab.research.google.com/github/uitml/GenerativeAI_course/blob/main/tasks/lab_llm_reasoning_analysis.ipynb)  
 We may reuse quite a lot from it when creating a testbench for evaluating our agents.
+- [LoCoMo](https://arxiv.org/abs/2402.17753)  
+Evaluation benchmark
