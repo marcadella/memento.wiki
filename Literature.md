@@ -5,7 +5,8 @@ Very useful paper presenting STM vs LTM, common architectures, and the experimen
 - [AI Agent Memory Management - When Markdown Files Are All You Need?](https://dev.to/imaginex/ai-agent-memory-management-when-markdown-files-are-all-you-need-5ekk)  
 Blog post about text-based memory agents.
 - [A-Mem: Agentic Memory for LLM Agents](https://arxiv.org/abs/2502.12110)  
-Zettelkasten-like memory (i.e. graph-based) --> For you Kian!
+Zettelkasten-like memory (i.e. graph-based) --> for you Kian!  
+Also contains a section on RAG (in `Related work`) --> for you Chrstian!
 
 ## Other resources
 
