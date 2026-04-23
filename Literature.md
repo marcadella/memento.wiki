@@ -6,7 +6,7 @@ Very useful paper presenting STM vs LTM, common architectures, and the experimen
 Blog post about text-based memory agents.
 - [A-Mem: Agentic Memory for LLM Agents](https://arxiv.org/abs/2502.12110)  
 Zettelkasten-like memory (i.e. graph-based) --> for you Kian!  
-Also contains a section on RAG (in `Related work`) --> for you Chrstian!
+Also contains a section on RAG (in `Related work`) --> for you Christian!
 
 ## Other resources
 
