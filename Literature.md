@@ -7,4 +7,5 @@ Blog post about text-based memory agents.
 
 ## Other resources
 
-- ...
+- [Benjamin's notebook](https://colab.research.google.com/github/uitml/GenerativeAI_course/blob/main/tasks/lab_llm_reasoning_analysis.ipynb)  
+We may reuse quite a lot from it when creating a testbench for evaluating our agents.
