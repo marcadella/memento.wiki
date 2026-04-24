@@ -1,6 +1,6 @@
 Tentative agent architecture:
 
-<img width="110" height="122" alt="image" src="https://github.com/user-attachments/assets/19302c98-6408-4176-ba5a-f033c8b4152f" />
+<img width="705" height="607" alt="image" src="https://github.com/user-attachments/assets/1c85a788-5db2-4aeb-a549-63c447dab211" />
 
 ### Processes
 
