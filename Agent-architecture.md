@@ -1,15 +1,17 @@
 Tentative agent architecture:
 
-<img width="705" height="607" alt="image" src="https://github.com/user-attachments/assets/1c85a788-5db2-4aeb-a549-63c447dab211" />
+<img width="705" height="607" alt="image" src="https://github.com/user-attachments/assets/faca1bcd-4ed7-466e-837d-66233f553920" />
 
 ### Processes
 
-- **P1**: Process taking in *Input* and *Context* and decides what to do next. It builds a plan and a list of queries to the memory:
+- **P1**: Process taking in *Input* and *Context* and produces a *Thought process*.  
+Ex: "X tells me he went to Spain in April. This is an important piece of information." 
+- **P2**: Process taking in the *Thought process* and builds a list of queries to the memory:
   - **Store**: store information from input.
   - **Retrieve**: retrieve information from memory.
   - **Delete**: delete information from memory (optional).
-- **P2**: Process taking in information retrieved from memory, the plan, and the current context, and produces a new context.
-- **P3**: Produces an output from new context.
+- **P3**: Process taking in information retrieved from memory, the thought process, and the current context, and produces a new context (or context update).
+- **P4**: Produces an output from new context.
 
 ### Memory
 
