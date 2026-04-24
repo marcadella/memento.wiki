@@ -10,7 +10,7 @@ Therefore, the more we write in the Wiki, the less stress we will have when writ
 
 ## Timeline
 
-- ????: Evaluation benchmark (see for instance https://arxiv.org/abs/2402.17753)(https://github.com/snap-research/LoCoMo)
+- ????: Evaluation benchmark (see for instance https://arxiv.org/abs/2402.17753) (https://github.com/snap-research/LoCoMo)
 - May 10th: All memory and agent implementations pushed to master
 - May 24th: 1st draft complete
 - May 31st: Report submission
