@@ -1,14 +1,14 @@
 Tentative agent architecture:
 
-<img width="705" height="607" alt="image" src="https://github.com/user-attachments/assets/1f2283e1-f269-4e6e-bfe8-478d7894e9d7" />
+<img width="110" height="122" alt="image" src="https://github.com/user-attachments/assets/19302c98-6408-4176-ba5a-f033c8b4152f" />
 
 ### Processes
 
-- **P1**: Process taking in *Input* and *Context* and decides what to do next regarding the memory. It could be none, one or many of:
+- **P1**: Process taking in *Input* and *Context* and decides what to do next. It builds a plan and a list of queries to the memory:
   - **Store**: store information from input.
   - **Retrieve**: retrieve information from memory.
   - **Delete**: delete information from memory (optional).
-- **P2**: Process taking in information retrieved from memory and the current context. It produces a new context.
+- **P2**: Process taking in information retrieved from memory, the plan, and the current context, and produces a new context.
 - **P3**: Produces an output from new context.
 
 ### Memory
