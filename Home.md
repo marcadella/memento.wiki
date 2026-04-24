@@ -22,5 +22,5 @@ Therefore, the more we write in the Wiki, the less stress we will have when writ
 - [ ] Graph-based memory: Kian
 - [ ] RAG-based memory: Christian
 - [ ] Agent architecture: Mayeul
-- [ ] Evaluation benchmark: ???
+- [ ] Evaluation benchmark: Kian
 - [ ] Report writing: All
