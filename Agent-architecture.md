@@ -19,6 +19,7 @@ One of:
 - None (context only)
 
 Notes:
+- At this level of description and as far as the agent is concerned, the memory is a black box. Memory implementations may contain LLM processes, databases, etc.
 - Memory receives plain text queries and outputs plain text, i.e. any embedding is done within the memory unit itself (the agent is not aware of any embedding activity / vector database, etc).
 - Interface to memory may be separate function calls with needed parameters (ex: `store("X went to Spain in April")`, `retrieve("When did X go to Spain?")`). An example of how to implement agentic functions can be found in [Step 3 of this blog post](https://www.aimletc.com/creating-an-ai-agent-with-self-managing-memory/).
 - Only operation *Retrieve* causes the memory unit to generate an output. This output is a Markdown file.
