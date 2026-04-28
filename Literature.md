@@ -11,6 +11,8 @@ Also contains a section on RAG (in `Related work`) --> for you Christian!
 Example of memory controller with prompts. --> for you Mayeul!
 - [RET-LLM: Towards a General Read-Write Memory for Large Language Models](https://arxiv.org/abs/2305.14322v2)  
 Another one on memory controller
+- [Generative Agents: Interactive Simulacra of Human Behavior](https://dl.acm.org/doi/10.1145/3586183.3606763)  
+Recency + importance + relevance (cosine similarity). Also cool is the *reflexion* stage.
 
 ## Other resources
 
