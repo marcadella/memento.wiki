@@ -7,7 +7,7 @@ Tentative agent architecture:
 - *Short term memory* (STM): Low-capacity, highly contextualized and highly mutable memory. Composed of:
   - *Contextual memory*: short document containing the immediate context the agent is currently being immersed in.  
 Ex: I am in a discussion with my friend agent Paul about the well being of turtles. Etc... Could also include current plan.  
-"Contextual memory could be saved and recalled???
+Contextual memory could be saved and recalled???
   - *Flash memory*: a copy of the $k$ last tokens of the discussion.
 - *Long term memory* (LTM): long-lasting and high capacity (but decontextualized) memory. Content may decay over time, but content is mostly immutable.
 
