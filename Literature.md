@@ -7,6 +7,10 @@ Blog post about text-based memory agents.
 - [A-Mem: Agentic Memory for LLM Agents](https://arxiv.org/abs/2502.12110)  
 Zettelkasten-like memory (i.e. graph-based) --> for you Kian!  
 Also contains a section on RAG (in `Related work`) --> for you Christian!
+- [Enhancing Large Language Model with Self-Controlled Memory Framework](https://arxiv.org/abs/2304.13343v4)  
+Example of memory controller with prompts. --> for you Mayeul!
+- [RET-LLM: Towards a General Read-Write Memory for Large Language Models](https://arxiv.org/abs/2305.14322v2)  
+Another one on memory controller
 
 ## Other resources
 
