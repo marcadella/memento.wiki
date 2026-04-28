@@ -25,3 +25,8 @@ Notes:
 - Memory receives plain text queries and outputs plain text, i.e. any embedding is done within the memory unit itself (the agent is not aware of any embedding activity / vector database, etc).
 - Interface to memory may be separate function calls with needed parameters (ex: `store("X went to Spain in April")`, `retrieve("When did X go to Spain?")`). An example of how to implement agentic functions can be found in [Step 3 of this blog post](https://www.aimletc.com/creating-an-ai-agent-with-self-managing-memory/).
 - Only operation *Retrieve* causes the memory unit to generate an output. This output is a Markdown file.
+
+### LLM
+
+[Alpaca](https://github.com/tatsu-lab/stanford_alpaca) is a fine-tuned model good at following user instructions.
+Available in LM studio. 2 years old.
