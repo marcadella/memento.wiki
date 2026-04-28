@@ -14,7 +14,7 @@ Another one on memory controller
 - [Generative Agents: Interactive Simulacra of Human Behavior](https://dl.acm.org/doi/10.1145/3586183.3606763)  
 Recency + importance + relevance (cosine similarity). Also cool is the *reflexion* stage.
 - [MemoryBank: Enhancing Large Language Models with Long-Term Memory](https://arxiv.org/abs/2305.10250v3)  
-Another one on memory dynamics (decay)
+Another one on memory dynamics (Ebbinghaus Forgetting Curve theory)
 
 ## Other resources
 
