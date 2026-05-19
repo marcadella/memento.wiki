@@ -1,6 +1,6 @@
 Tentative agent architecture:
 
-<img alt="image" src="https://github.com/user-attachments/assets/9ed6a343-1160-408d-a19c-661949f02b10" />
+<img alt="image" src="https://github.com/user-attachments/assets/59181506-704c-4445-ab60-5f676859afd8" />
 
 ### LLMs
 
