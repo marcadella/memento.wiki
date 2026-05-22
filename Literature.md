@@ -16,6 +16,18 @@ Recency + importance + relevance (cosine similarity). Also cool is the *reflexio
 - [MemoryBank: Enhancing Large Language Models with Long-Term Memory](https://arxiv.org/abs/2305.10250v3)  
 Another one on memory dynamics (Ebbinghaus Forgetting Curve theory)
 
+## Thematic
+
+- Token saving
+  - [TDS](https://towardsdatascience.com/agentic-ai-how-to-save-on-tokens/)
+- Agent evaluation
+  - [TDS](https://towardsdatascience.com/agentic-ai-evaluation-playbook/)  
+Whole agent testing: <img width="402" height="192" alt="image" src="https://github.com/user-attachments/assets/66c17853-8127-4c5c-a564-161a4a502ef8" />  
+<img width="664" height="316" alt="image" src="https://github.com/user-attachments/assets/14206554-5ac3-4602-b985-843449dc9533" />
+
+  - [Evaluation tools](https://github.com/ilsilfverskiold/Awesome-LLM-Resources-List/blob/main/README.md#evaluation-frameworks-and-add-ons)
+
+
 ## Other resources
 
 - [Benjamin's notebook](https://colab.research.google.com/github/uitml/GenerativeAI_course/blob/main/tasks/lab_llm_reasoning_analysis.ipynb)  
