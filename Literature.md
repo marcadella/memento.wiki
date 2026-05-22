@@ -26,6 +26,12 @@ Whole agent testing: <img width="402" height="192" alt="image" src="https://gith
 <img width="664" height="316" alt="image" src="https://github.com/user-attachments/assets/14206554-5ac3-4602-b985-843449dc9533" />
 
   - [Evaluation tools](https://github.com/ilsilfverskiold/Awesome-LLM-Resources-List/blob/main/README.md#evaluation-frameworks-and-add-ons)
+  - [LTM](https://towardsdatascience.com/agentic-ai-implementing-long-term-memory/)  
+<img width="649" height="346" alt="image" src="https://github.com/user-attachments/assets/aceeffa7-1ff9-450a-a0bd-0dc57e933f35" />
+<img width="653" height="298" alt="image" src="https://github.com/user-attachments/assets/b1b8da4c-7cdb-4f1f-b01b-a274c0273067" />
+<img width="659" height="221" alt="image" src="https://github.com/user-attachments/assets/ce2d89e6-4cb8-4887-b4e1-9b7b62b5d5ff" />
+
+
 
 
 ## Other resources
